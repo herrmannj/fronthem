@@ -1,3 +1,17 @@
+2026-02-19
+- transmit sunrise/sunset for UZSU
+- make websocket port and message size configurable
+- new JSONdata converter
+
+2023-12-18
+- extended plot durations to allow usage of all smartVISU plot features
+
+2022-11-19
+- workaround for sporadic fhem crashes
+
+2022-09-08
+- Adaptions to smartVISU v2.9+ from 2018: thx raman
+
 2017-12-15
 - Modified state handling in received events: thx ddtlabs
 
